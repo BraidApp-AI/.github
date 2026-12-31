@@ -18,11 +18,7 @@ Anna is an AI-powered family assistant that helps parents manage schedules, meal
 
 **Pricing**
 
-| Tier | Price | What it does |
-|---|---|---|
-| Helper | Free | Manual entry, limited voice |
-| Partner | $16 / month | Full integrations, unlimited voice |
-| Village | $80 / month | Agentic actions, multi-member family coordination |
+One plan. Free for 14 days, then US$20 a month or US$192 a year. See the [pricing page](https://www.hianna.ai/pricing).
 
 ## Links
 
